@@ -1,12 +1,10 @@
 # muriloo.dev
 
-Source for [muriloo.dev](https://muriloo.dev), Murilo Moura's personal link hub and writing home.
+Source for [muriloo.dev](https://muriloo.dev), Murilo Moura's personal link hub.
 
-The site is plain HTML and CSS. It groups social profiles, AI and developer-tooling projects, products, and the canonical writing page at `/artigos/`.
+Plain static HTML and CSS featuring core social profiles (`cv.muriloo.dev`, LinkedIn, GitHub, Hugging Face, X, Instagram) and selected AI, MCP, and product engineering work.
 
 ## Preview
-
-Serve the repository root with any static server:
 
 ```bash
 npx serve .
@@ -14,5 +12,4 @@ npx serve .
 
 ## Deploy
 
-The production site runs on the Cloudflare Pages project `murilo-links`.
-
+Deployed on Cloudflare Pages (`murilo-links`).
